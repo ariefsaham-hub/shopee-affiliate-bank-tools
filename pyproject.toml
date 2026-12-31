@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shopee-affiliate-bank-tools"
+version = "0.1.0"
+description = "Audit a Markdown affiliate product bank: duplicate links, missing links, blocked products. Links are read, never opened."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Muchamad Arief Rahmansyah" }]
+
+[project.scripts]
+affiliate-bank = "affiliate_bank.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
